@@ -1,0 +1,28 @@
+services:
+  akia_app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    container_name: akia_app
+    restart: always
+    environment:
+      - NEXT_PUBLIC_MEDUSA_BACKEND_URL=${NEXT_PUBLIC_MEDUSA_BACKEND_URL}
+      - NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY=${NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY}
+      - NEXT_PUBLIC_APP_URL=${NEXT_PUBLIC_APP_URL}
+    networks:
+      - app-network
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.tcheko-app-local.rule=Host(`${AKIA_LOCAL_HOST}`)"
+      - "traefik.http.routers.tcheko-app-local.entrypoints=web"
+      - "traefik.http.routers.tcheko-app-prod.rule=Host(`${AKIA_PROD_HOST}`)"
+      - "traefik.http.routers.tcheko-app-prod.entrypoints=websecure"
+      - "traefik.http.routers.tcheko-app-prod.tls=true"
+      - "traefik.http.routers.tcheko-app-prod.tls.certresolver=letsencrypt"
+      - "traefik.http.services.tcheko-app.loadbalancer.server.port=${APP_PORT}"
+
+networks:
+  app-network:
+    external: true

@@ -1,0 +1,72 @@
+
+/* luxyna */
+@font-face {
+  font-family: "luxyna";
+  src: url("/fonts/luxyna/LUXYNA.ttf") format("ttf"), url("/fonts/luxyna/LUXYNA.woff")
+    format("woff"), url("/fonts/luxyna/LUXYNA.otf") format("otf"), url("/fonts/luxyna/LUXYNA.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "luxyna";
+  src: url("/fonts/luxyna/LUXYNA.ttf") format("ttf"), url("/fonts/luxyna/LUXYNA.woff")
+    format("woff"), url("/fonts/luxyna/LUXYNA.otf") format("otf"), url("/fonts/luxyna/LUXYNA.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* montage-serif */
+@font-face {
+  font-family: "montage-serif";
+  src: url("/fonts/montage-serif/MontageSerifFont-Regular.otf") format("otf"), url("/fonts/montage-serif/MontageSerifFont-Regular.ttf")
+    format("ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "montage-serif";
+  src: url("/fonts/montage-serif/MontageSerifFont-Regular.otf") format("otf"), url("/fonts/montage-serif/MontageSerifFont-Regular.ttf")
+    format("ttf");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* warmhigh */
+@font-face {
+  font-family: "warmhigh";
+  src: url("/fonts/warmhigh/Warmhigh.otf") format("otf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "warmhigh";
+  src: url("/fonts/warmhigh/Warmhigh.otf") format("otf");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+.luxyna {
+  font-family: "luxyna", sans-serif;
+}
+
+.montage-serif {
+  font-family: "montage-serif", sans-serif;
+}
+
+.warmhigh {
+  font-family: "warmhigh", sans-serif;
+}
+

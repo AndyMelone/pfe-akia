@@ -1,0 +1,50 @@
+# Dépendances locales
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Fichiers de build et sorties
+.next/
+out/
+dist/
+build/
+*.log
+
+# Fichiers de configuration locaux
+# .env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Fichiers générés par TypeScript
+tsconfig.tsbuildinfo
+
+# Fichiers IDE et éditeurs
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Fichiers système et temporaires
+.DS_Store
+*.tmp
+*.bak
+
+# Fichiers de documentation et tests
+docs/
+test/
+tests/
+coverage/
+
+# Fichiers ignorés par Git
+.git
+.gitignore
+
+# Dossiers spécifiques au projet
+uploads/          
+public/static/     

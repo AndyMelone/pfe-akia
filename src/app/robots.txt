@@ -1,0 +1,3 @@
+User-Agent: *
+Disallow: /logo/akia-logo-white.svg
+Sitemap: https://akia.data354.com/sitemap.xml
